@@ -37,4 +37,4 @@ The greatest challenges:
 
 ## Goal of Wiki
 
-This wiki's goal is to foster a community that helps to connect the AI Commons community, and grow a knowledge base around it. It's inspired by the [http://wiki.c2.com C2 wiki] of the mid-90s which had a large impact on software engineering & [http://wiki.c2.com/?SoftwareDesignPatternsIndex patterns], and the [http://tokenengineering.net Token Engineering wiki] which helped launch the field of Token Engineering. Consider all content here to be WIP:) This wiki also links to meatspace events.
+This wiki's goal is to foster a community that helps to connect the AI Commons community, and grow a knowledge base around it. It's inspired by the [C2 wiki](http://wiki.c2.com) & [patterns index](http://wiki.c2.com/?SoftwareDesignPatternsIndex) of the mid-90s which had a large impact on software engineering, and the [Token Engineering wiki](http://tokenengineering.net) which helped launch the field of Token Engineering. Consider all content here to be WIP:) This wiki also links to meatspace events.
